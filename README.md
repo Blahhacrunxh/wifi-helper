@@ -60,3 +60,6 @@ Install the recommended packages first:
 ```bash
 sudo apt update
 sudo apt install net-tools wireless-tools iw network-manager ieee-data nano
+
+Install chmod +x wifi_.sh
+Run ./wifi_.sh
